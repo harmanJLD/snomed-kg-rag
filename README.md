@@ -74,8 +74,3 @@ If you use this material, please cite:
 - **Code** (Cypher templates, scripts): MIT License — see `LICENSE`.
 - **Data** (sample triples, schema):
   Creative Commons Attribution 4.0 International (CC BY 4.0).
-
-## Contact
-
-Harmandeep Kaur — `harmandeep.kaur@uconn.edu`
-Department of Computer Science & Engineering, University of Connecticut.
